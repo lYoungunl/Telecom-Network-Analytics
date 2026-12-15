@@ -1,0 +1,117 @@
+{
+  "run_at": "2026-12-15T18:06:18.078731+00:00",
+  "all_passed": true,
+  "tables": [
+    {
+      "table": "telecom",
+      "checks": {
+        "schema": {
+          "passed": true,
+          "missing_columns": []
+        },
+        "completeness": {
+          "passed": true,
+          "null_share": {
+            "timestamp": 0.0,
+            "tower_id": 0.0,
+            "users_connected": 0.0,
+            "download_speed": 0.0,
+            "upload_speed": 0.0,
+            "latency": 0.0,
+            "weather": 0.0,
+            "congestion": 0.0
+          }
+        },
+        "uniqueness": {
+          "passed": true,
+          "duplicate_rows": 0
+        },
+        "range": {
+          "passed": true,
+          "failures": {}
+        },
+        "referential_integrity": {
+          "passed": true,
+          "invalid_tower_ids": 0
+        },
+        "freshness": {
+          "passed": true,
+          "max_timestamp": "2025-01-31 00:00:00"
+        }
+      },
+      "quarantine": {
+        "path": null,
+        "rows": 0
+      }
+    },
+    {
+      "table": "weather",
+      "checks": {
+        "schema": {
+          "passed": true,
+          "missing_columns": []
+        },
+        "completeness": {
+          "passed": true,
+          "null_share": {}
+        },
+        "uniqueness": {
+          "passed": true,
+          "duplicate_rows": 0
+        },
+        "freshness": {
+          "passed": true,
+          "max_timestamp": "2025-01-31 23:00:00"
+        }
+      }
+    },
+    {
+      "table": "news",
+      "checks": {
+        "schema": {
+          "passed": true,
+          "missing_columns": []
+        },
+        "completeness": {
+          "passed": true,
+          "null_share": {}
+        },
+        "uniqueness": {
+          "passed": true,
+          "duplicate_rows": 0
+        },
+        "freshness": {
+          "passed": true,
+          "max_timestamp": "2025-01-31 23:45:00"
+        }
+      }
+    },
+    {
+      "table": "accidents",
+      "checks": {
+        "schema": {
+          "passed": true,
+          "missing_columns": []
+        },
+        "completeness": {
+          "passed": true,
+          "null_share": {}
+        },
+        "uniqueness": {
+          "passed": true,
+          "duplicate_rows": 0
+        },
+        "range": {
+          "passed": true,
+          "failures": {
+            "accidents": 0
+          }
+        },
+        "freshness": {
+          "passed": true,
+          "max_timestamp": "2025-01-31 00:00:00"
+        }
+      }
+    }
+  ]
+}
